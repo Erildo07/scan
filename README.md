@@ -27,11 +27,14 @@ cd scan
 
 # 3. Ver os arquivos
 ls
+ 
+# 4. Entrar nas pastas scripts
+cd scripts/
 
-# 4. Dar permissão de execução
+# 5. Dar permissão de execução
 chmod +x scan.sh
 
-# 5. Executar o script
+# 6. Executar o script
 ./scan.sh
 
 
